@@ -1,0 +1,321 @@
+Idea ID,App idea,Genre group,Missing genre or sub-genre,Heuristic rating (out of 10),Hook,Genre fit,Freshness,Buildable,Depth
+711,Lanternwright,Role-playing,Action RPG,8,2,1,2,1,2
+712,Rootbound,Role-playing,Action RPG,8,2,2,1,1,2
+713,The Debt Blade,Role-playing,Action RPG,8,2,2,1,1,2
+714,Salt and Sinew,Role-playing,Action RPG,7,2,2,1,0,2
+715,Echo of the Fallen,Role-playing,Action RPG,7,2,1,1,1,2
+716,The Seventh Bell,Role-playing,Turn-based or JRPG,8,1,2,1,2,2
+717,Grandmother's Grimoire,Role-playing,Turn-based or JRPG,8,2,2,1,1,2
+718,Weather Choir,Role-playing,Turn-based or JRPG,8,2,2,1,1,2
+719,Masks of Orrery,Role-playing,Turn-based or JRPG,8,2,2,1,1,2
+720,The Cartographer's Oath,Role-playing,Turn-based or JRPG,6,1,2,1,0,2
+721,The Glass Regent,Role-playing,Story-driven RPG,9,2,2,2,1,2
+722,The Census Taker,Role-playing,Story-driven RPG,8,2,2,1,1,2
+723,Saltmarsh Verdict,Role-playing,Story-driven RPG,8,2,2,2,1,1
+724,Ferryman's Ledger,Role-playing,Story-driven RPG,7,1,2,1,1,2
+725,Oathsworn and Tired,Role-playing,Story-driven RPG,7,2,2,1,1,1
+726,Paper Legion,Role-playing,Tactical RPG,9,2,2,1,2,2
+727,The Bannermen,Role-playing,Tactical RPG,8,2,2,1,1,2
+728,Avalanche Company,Role-playing,Tactical RPG,8,1,2,2,1,2
+729,Sinking Spires,Role-playing,Tactical RPG,7,1,2,1,1,2
+730,Mercy Roster,Role-playing,Tactical RPG,7,1,2,1,1,2
+731,Tidepool Titans,Role-playing,Monster collecting,9,2,2,2,1,2
+732,Mossback Keepers,Role-playing,Monster collecting,8,2,2,1,1,2
+733,The Borrowed Menagerie,Role-playing,Monster collecting,8,2,2,1,1,2
+734,Inkling Field Notes,Role-playing,Monster collecting,8,2,2,2,1,1
+735,Signal Beasts,Role-playing,Monster collecting,7,1,2,1,1,2
+736,Thousand Small Steps,Role-playing,MMORPG,8,2,2,1,1,2
+737,One World Map,Role-playing,MMORPG,7,2,2,2,0,1
+738,The Long Winter Shard,Role-playing,MMORPG,6,2,2,1,0,1
+739,Guild of Echoes,Role-playing,MMORPG,6,2,2,1,0,1
+740,Colossus Harbor,Role-playing,MMORPG,6,2,2,1,0,1
+741,Ammunition Is Light,Shooters,First-person shooter,9,2,2,2,1,2
+742,Last Round Returns,Shooters,First-person shooter,9,1,2,2,2,2
+743,Recoil Climb,Shooters,First-person shooter,8,2,2,0,2,2
+744,Frost Lance,Shooters,First-person shooter,8,2,2,1,1,2
+745,The Quiet Floor,Shooters,First-person shooter,6,1,2,0,1,2
+746,Umbrella Sappers,Shooters,Third-person shooter,8,2,2,1,1,2
+747,Junk Orbit Ranger,Shooters,Third-person shooter,8,2,2,1,1,2
+748,The Courier's Holster,Shooters,Third-person shooter,8,1,2,2,1,2
+749,Kite Gunner,Shooters,Third-person shooter,8,2,2,1,1,2
+750,Paint Marshal,Shooters,Third-person shooter,7,1,2,1,1,2
+751,Dandelion Drift,Shooters,Shoot 'em up or bullet hell,9,2,2,2,1,2
+752,Inkstorm,Shooters,Shoot 'em up or bullet hell,9,2,2,1,2,2
+753,Pocket Armada,Shooters,Shoot 'em up or bullet hell,9,2,2,1,2,2
+754,Choir of Comets,Shooters,Shoot 'em up or bullet hell,8,1,2,1,2,2
+755,Moth and Furnace,Shooters,Shoot 'em up or bullet hell,8,2,2,1,1,2
+756,Last Plank,Shooters,Battle royale,8,2,2,1,1,2
+757,Thawline,Shooters,Battle royale,7,2,2,1,0,2
+758,Heirloom Royale,Shooters,Battle royale,7,2,2,2,0,1
+759,Museum After Dark,Shooters,Battle royale,7,2,2,1,1,1
+760,Last Lantern Standing,Shooters,Battle royale,6,1,2,1,0,2
+761,Pass the Power,Shooters,Hero shooter,8,2,2,1,1,2
+762,Season Keepers,Shooters,Hero shooter,7,2,2,2,0,1
+763,The Relay Squad,Shooters,Hero shooter,6,2,2,1,0,1
+764,Borrowed Faces,Shooters,Hero shooter,6,2,2,1,0,1
+765,Orchestra Outlaws,Shooters,Hero shooter,5,1,2,1,0,1
+766,Moving Day,Shooters,Extraction shooter,8,2,2,2,1,1
+767,Lighthouse Salvage,Shooters,Extraction shooter,6,1,2,1,1,1
+768,The Seed Vault,Shooters,Extraction shooter,6,2,2,1,0,1
+769,Ashfall Run,Shooters,Extraction shooter,6,2,2,1,0,1
+770,Debt to the Station,Shooters,Extraction shooter,5,1,2,1,0,1
+771,Darkroom Sheriff,Shooters,Light gun,9,2,2,2,1,2
+772,Carnival of Shadows,Shooters,Light gun,8,2,2,2,1,1
+773,Bubble Bailiff,Shooters,Light gun,7,1,2,1,1,2
+774,Window Washers in Space,Shooters,Light gun,7,1,2,2,1,1
+775,The Picture-Book Hunt,Shooters,Light gun,6,1,2,2,1,0
+776,Stance Debt,Fighting and brawling,One-on-one fighter,9,2,2,2,1,2
+777,The Calligraphers,Fighting and brawling,One-on-one fighter,9,2,2,2,1,2
+778,Borrowed Style,Fighting and brawling,One-on-one fighter,9,2,2,2,1,2
+779,Echo Fist,Fighting and brawling,One-on-one fighter,8,2,2,1,1,2
+780,Puppet Court,Fighting and brawling,One-on-one fighter,7,2,2,1,1,1
+781,Teacup Tumult,Fighting and brawling,Platform fighter,8,2,2,1,1,2
+782,Cloudbreakers,Fighting and brawling,Platform fighter,7,1,2,1,1,2
+783,Balloon Brawl,Fighting and brawling,Platform fighter,7,2,2,0,1,2
+784,Magnet Mayhem,Fighting and brawling,Platform fighter,6,1,2,0,1,2
+785,Pop-up Rumble,Fighting and brawling,Platform fighter,5,1,2,1,0,1
+786,The Last Shift Diner,Fighting and brawling,Beat 'em up,9,2,2,1,2,2
+787,Conga Fury,Fighting and brawling,Beat 'em up,8,2,2,1,1,2
+788,Umbrella Alley,Fighting and brawling,Beat 'em up,8,2,2,1,1,2
+789,Block Party Defenders,Fighting and brawling,Beat 'em up,7,1,2,1,1,2
+790,Uncle Returns,Fighting and brawling,Beat 'em up,5,1,1,1,1,1
+791,Crowd Work,Fighting and brawling,Wrestling or boxing,9,2,2,2,1,2
+792,Corner Coach,Fighting and brawling,Wrestling or boxing,9,2,2,2,1,2
+793,Southpaw Garage,Fighting and brawling,Wrestling or boxing,8,1,2,2,1,2
+794,Mask on the Line,Fighting and brawling,Wrestling or boxing,8,2,2,2,1,1
+795,Kaiju Ringside,Fighting and brawling,Wrestling or boxing,6,2,2,1,0,1
+796,The Kettle Knight,Action-adventure,Zelda-style adventure,8,2,2,1,1,2
+797,The Bellfounder's Island,Action-adventure,Zelda-style adventure,6,1,2,1,1,1
+798,Needle and Compass,Action-adventure,Zelda-style adventure,6,1,2,1,1,1
+799,Orchard Keys,Action-adventure,Zelda-style adventure,6,1,2,2,0,1
+800,Postmaster of the Deep,Action-adventure,Zelda-style adventure,5,1,2,1,0,1
+801,Diving Bell,Action-adventure,Metroidvania,8,2,2,1,1,2
+802,Lost Limbs Factory,Action-adventure,Metroidvania,8,2,2,1,1,2
+803,Clockwork Molt,Action-adventure,Metroidvania,7,2,2,1,1,1
+804,The Unlit Cathedral,Action-adventure,Metroidvania,6,1,2,1,1,1
+805,Root Network,Action-adventure,Metroidvania,6,2,2,1,0,1
+806,Regret Knights,Action-adventure,Soulslike,8,2,2,1,1,2
+807,Ember Debt,Action-adventure,Soulslike,8,2,2,1,1,2
+808,The Candle Pilgrim,Action-adventure,Soulslike,7,2,2,1,1,1
+809,The Bone Archivist,Action-adventure,Soulslike,7,1,2,1,1,2
+810,Tidewrought,Action-adventure,Soulslike,6,1,2,1,1,1
+811,Longblade,Action-adventure,Hack and slash,8,2,2,1,2,1
+812,Ribbon Saber,Action-adventure,Hack and slash,7,2,2,1,1,1
+813,Stormcaller Ronin,Action-adventure,Hack and slash,7,2,2,1,1,1
+814,The Glaciersmith,Action-adventure,Hack and slash,7,2,2,1,1,1
+815,Twin Tempo,Action-adventure,Hack and slash,7,1,2,1,1,2
+816,The Inkwell Descent,Roguelikes,Roguelike,9,2,2,2,1,2
+817,Turnkey Tower,Roguelikes,Roguelike,9,2,2,2,1,2
+818,Grave Gardener,Roguelikes,Roguelike,8,2,2,1,1,2
+819,Larder Depths,Roguelikes,Roguelike,8,2,2,1,1,2
+820,The Cursed Inventory,Roguelikes,Roguelike,8,2,2,1,1,2
+821,Second Draft,Roguelikes,Roguelite,8,2,2,1,1,2
+822,Lighthouse Heirs,Roguelikes,Roguelite,7,1,2,1,1,2
+823,The Sinking Caravan,Roguelikes,Roguelite,7,1,2,1,1,2
+824,Potion Orphanage,Roguelikes,Roguelite,6,1,2,1,1,1
+825,Meteor Miner,Roguelikes,Roguelite,6,1,2,1,1,1
+826,Beekeeper's Last Stand,Roguelikes,Survivors-like,8,2,2,1,1,2
+827,Parade Panic,Roguelikes,Survivors-like,8,2,2,1,1,2
+828,Pond Plague,Roguelikes,Survivors-like,8,2,2,1,1,2
+829,Lullaby Swarm,Roguelikes,Survivors-like,6,1,2,0,1,2
+830,Static Cling,Roguelikes,Survivors-like,6,1,2,0,1,2
+831,The Night Ferry,Horror,Survival horror,9,2,2,2,1,2
+832,Cold Storage,Horror,Survival horror,9,2,2,2,1,2
+833,Wax Wing,Horror,Survival horror,8,2,2,1,1,2
+834,The Well Family,Horror,Survival horror,6,1,2,1,1,1
+835,Signal Cabin,Horror,Survival horror,6,1,2,1,1,1
+836,The Helpful Neighbor,Horror,Psychological horror,9,2,2,2,1,2
+837,Room for One More,Horror,Psychological horror,8,2,2,2,1,1
+838,Rehearsal,Horror,Psychological horror,8,2,2,2,1,1
+839,Floor Plan,Horror,Psychological horror,8,2,2,2,1,1
+840,Voicemail From Tuesday,Horror,Psychological horror,6,1,2,1,1,1
+841,Choir Loft,Puzzle,Match-3,9,2,2,1,2,2
+842,Stew Pot,Puzzle,Match-3,8,2,2,1,1,2
+843,Lantern Festival,Puzzle,Match-3,8,2,2,1,1,2
+844,Fossil Match,Puzzle,Match-3,6,1,2,1,1,1
+845,Three Little Weathers,Puzzle,Match-3,6,1,2,0,1,2
+846,Sediment,Puzzle,Falling blocks,9,2,2,2,1,2
+847,Snowfall Village,Puzzle,Falling blocks,9,2,2,1,2,2
+848,Two Gravities,Puzzle,Falling blocks,9,2,2,1,2,2
+849,Moving Truck,Puzzle,Falling blocks,8,2,2,1,1,2
+850,Jelly Tower,Puzzle,Falling blocks,7,1,2,0,2,2
+851,The Clockmaker's Lift,Puzzle,Escape room,8,2,2,2,1,1
+852,Stage Manager Locked In,Puzzle,Escape room,7,2,2,2,1,0
+853,Split Cell,Puzzle,Escape room,7,2,2,2,1,0
+854,Submarine Tea Room,Puzzle,Escape room,6,1,2,2,1,0
+855,The Greenhouse Vault,Puzzle,Escape room,6,1,2,2,1,0
+856,Before and After the Party,Puzzle,Hidden object,8,2,2,2,1,1
+857,The Night Market,Puzzle,Hidden object,7,2,2,2,1,0
+858,Burrow Census,Puzzle,Hidden object,7,2,2,2,1,0
+859,Attic of Seasons,Puzzle,Hidden object,6,2,2,1,1,0
+860,Stage Sweep,Puzzle,Hidden object,6,1,2,2,1,0
+861,Rootstone,Puzzle,Block pushing (Sokoban),9,2,2,2,1,2
+862,Mirror Movers,Puzzle,Block pushing (Sokoban),8,2,2,0,2,2
+863,Library Cart,Puzzle,Block pushing (Sokoban),7,1,2,1,2,1
+864,Cheese Cellar,Puzzle,Block pushing (Sokoban),7,2,2,1,1,1
+865,Penguin Porters,Puzzle,Block pushing (Sokoban),6,1,2,0,2,1
+866,Apartment Ledger,Puzzle,"Number grids (Sudoku, nonograms)",9,2,2,1,2,2
+867,Mosaic Census,Puzzle,"Number grids (Sudoku, nonograms)",8,2,2,2,1,1
+868,Star Stitcher,Puzzle,"Number grids (Sudoku, nonograms)",7,1,2,1,2,1
+869,Orchard Rows,Puzzle,"Number grids (Sudoku, nonograms)",6,1,2,1,1,1
+870,Tide Table Grids,Puzzle,"Number grids (Sudoku, nonograms)",6,1,2,1,1,1
+871,"Retired Wizard, Broken Sink",Puzzle,Point-and-click adventure,8,2,2,2,1,1
+872,The Last Lighthouse Bulb,Puzzle,Point-and-click adventure,7,2,2,1,1,1
+873,The Umbrella Thief,Puzzle,Point-and-click adventure,6,1,2,1,1,1
+874,Curator of Small Wonders,Puzzle,Point-and-click adventure,6,1,2,1,1,1
+875,Goat Mayor,Puzzle,Point-and-click adventure,5,1,2,1,1,0
+876,Toast Escape,Action,Endless runner,9,2,2,2,2,1
+877,Snowball Ambassador,Action,Endless runner,9,2,2,1,2,2
+878,Glacier Courier,Action,Endless runner,8,2,2,1,2,1
+879,Cloudfall Sprint,Action,Endless runner,6,1,2,0,2,1
+880,Night Train Rooftops,Action,Endless runner,6,1,2,1,1,1
+881,One Touch Town,Action,Soccer,9,2,2,1,2,2
+882,Keeper's Gambit,Action,Soccer,9,2,2,2,1,2
+883,Wind Cup,Action,Soccer,9,2,2,1,2,2
+884,Street Cup Alley,Action,Soccer,8,2,2,1,1,2
+885,Muddy League,Action,Soccer,6,1,2,1,0,2
+886,Fourth and Frozen,Action,American football,9,2,2,2,1,2
+887,The Audible,Action,American football,9,2,2,1,2,2
+888,Playbook Scrawl,Action,American football,8,1,2,1,2,2
+889,Backyard Bowl,Action,American football,7,2,2,1,1,1
+890,Lineman's Dance,Action,American football,6,1,2,1,1,1
+891,Doubles Telepathy,Action,Tennis,9,2,2,2,1,2
+892,Rally Ledger,Action,Tennis,8,1,2,1,2,2
+893,Garden Court,Action,Tennis,7,1,2,1,1,2
+894,Racket Smith,Action,Tennis,7,1,2,1,1,2
+895,Moon Open,Action,Tennis,7,1,2,1,1,2
+896,Ice Hole Neighbors,Action,Fishing,9,2,2,2,1,2
+897,The Big One Remembers,Action,Fishing,9,2,2,2,1,2
+898,Fly Tier's Creek,Action,Fishing,8,2,2,1,1,2
+899,Deep Line Stories,Action,Fishing,6,1,2,1,1,1
+900,Canopy Fishing,Action,Fishing,6,1,2,1,1,1
+901,Truffle Hounds,Action,Hunting,9,2,2,1,2,2
+902,Tracks in Fresh Snow,Action,Hunting,7,2,2,1,1,1
+903,The Folklore Warden,Action,Hunting,7,1,2,1,1,2
+904,Silent Falconer,Action,Hunting,7,1,2,2,1,1
+905,Invasive Season,Action,Hunting,6,1,2,1,1,1
+906,Track Layers,Action,Kart racing,9,2,2,1,2,2
+907,Pit Crew Parade,Action,Kart racing,8,2,2,1,1,2
+908,Pumpkin Cart Cup,Action,Kart racing,8,2,2,1,1,2
+909,Bathtub Derby,Action,Kart racing,7,1,2,1,1,2
+910,Grocery Grand Prix,Action,Kart racing,6,1,2,0,1,2
+911,Mountain Post Rally,Action,Simulation racing,9,2,2,2,1,2
+912,Solar Crossing,Action,Simulation racing,7,1,2,1,1,2
+913,Tide Sand Speedway,Action,Simulation racing,7,2,2,1,0,2
+914,Endurance of One,Action,Simulation racing,5,1,1,1,0,2
+915,Old Iron,Action,Simulation racing,5,1,2,1,0,1
+916,Winch Rescue,Action,Fitness games,8,2,2,1,2,1
+917,Lighthouse Stairs,Action,Fitness games,7,1,2,1,2,1
+918,Garden Stretch,Action,Fitness games,7,1,2,1,2,1
+919,Balance Ferry,Action,Fitness games,7,2,2,1,1,1
+920,Drum the Dragon Awake,Action,Fitness games,6,1,2,1,2,0
+921,Courier Command,Strategy,Real-time strategy,9,2,2,2,1,2
+922,Ant Season,Strategy,Real-time strategy,8,2,2,1,1,2
+923,Tide Lords,Strategy,Real-time strategy,8,2,2,1,1,2
+924,Mycelium War,Strategy,Real-time strategy,8,2,2,1,1,2
+925,Skyhook Harvest,Strategy,Real-time strategy,8,2,2,2,0,2
+926,Scarecrow Watch,Strategy,Tower defense,9,2,2,2,1,2
+927,River Gates,Strategy,Tower defense,9,2,2,2,1,2
+928,Living Wall,Strategy,Tower defense,8,2,2,1,1,2
+929,Bedtime Bastion,Strategy,Tower defense,7,1,2,1,2,1
+930,Reverse Siege Picnic,Strategy,Tower defense,7,1,2,1,2,1
+931,Shepherd Lane,Strategy,MOBA,8,2,2,1,1,2
+932,Lantern Lanes,Strategy,MOBA,7,2,2,2,0,1
+933,Caravan Clash,Strategy,MOBA,6,2,2,1,0,1
+934,Choir Arena,Strategy,MOBA,6,2,2,1,0,1
+935,Titan Gardeners,Strategy,MOBA,5,1,2,1,0,1
+936,Calendar Kingdoms,Strategy,4X,9,2,2,2,1,2
+937,Seed Ark,Strategy,4X,7,2,2,1,1,1
+938,Ocean Clans,Strategy,4X,7,2,2,1,1,1
+939,Lost Library Expansion,Strategy,4X,7,2,2,2,0,1
+940,Under-Empire,Strategy,4X,6,1,2,1,1,1
+941,Slow Empire,Strategy,Grand strategy,8,2,2,1,1,2
+942,Currency of Crowns,Strategy,Grand strategy,8,2,2,1,1,2
+943,The Guild Century,Strategy,Grand strategy,7,2,2,1,0,2
+944,The Marriage Atlas,Strategy,Grand strategy,6,1,2,1,0,2
+945,Glacier Age,Strategy,Grand strategy,6,1,2,1,1,1
+946,War of the Kites,Strategy,Wargames,9,2,2,1,2,2
+947,Paper Fleet,Strategy,Wargames,9,2,2,2,1,2
+948,Supply Line,Strategy,Wargames,8,1,2,1,2,2
+949,Fog at Heron Ford,Strategy,Wargames,7,1,2,1,1,2
+950,Winter Quarters,Strategy,Wargames,7,1,2,1,1,2
+951,Haunted Dollhouse,Strategy,Auto battlers,9,2,2,1,2,2
+952,Recipe Rumble,Strategy,Auto battlers,8,1,2,1,2,2
+953,Toy Chest Tactics,Strategy,Auto battlers,8,1,2,1,2,2
+954,Ecosystem Arena,Strategy,Auto battlers,8,1,2,1,2,2
+955,Orchestra Duel,Strategy,Auto battlers,8,1,2,1,2,2
+956,Heirloom Cards,Strategy,Trading card games,9,2,2,2,1,2
+957,Postcard Duels,Strategy,Trading card games,8,2,2,1,1,2
+958,Folded Spells,Strategy,Trading card games,8,2,2,2,1,1
+959,Market Mythos,Strategy,Trading card games,8,2,2,1,1,2
+960,Weather Deck,Strategy,Trading card games,7,1,2,1,1,2
+961,Monastery Scriptorium,Strategy,Worker placement,9,2,2,2,1,2
+962,Festival Crew,Strategy,Worker placement,9,2,2,2,1,2
+963,Ark Builders,Strategy,Worker placement,9,2,2,2,1,2
+964,Volcano Village,Strategy,Worker placement,8,1,2,1,2,2
+965,Lighthouse Union,Strategy,Worker placement,7,1,2,1,1,2
+966,Houseshare,Simulation,Life sim,8,2,2,1,2,1
+967,Forty Square Meters,Simulation,Life sim,6,1,2,1,1,1
+968,Night Owl,Simulation,Life sim,6,1,2,1,1,1
+969,The Allotment Years,Simulation,Life sim,6,1,2,1,1,1
+970,Second Spring,Simulation,Life sim,5,1,2,1,0,1
+971,Pen Pal Harbor,Simulation,Dating sim,8,2,2,2,1,1
+972,Plant Sitter,Simulation,Dating sim,8,2,2,2,1,1
+973,Love in the Lost and Found,Simulation,Dating sim,8,2,2,2,1,1
+974,"Table for Two, Again",Simulation,Dating sim,6,1,2,1,2,0
+975,Dance Card,Simulation,Dating sim,6,1,2,1,1,1
+976,Cloud Puppy,Simulation,Pet raising,8,2,2,2,1,1
+977,Pocket Axolotl,Simulation,Pet raising,7,1,2,1,2,1
+978,The Dragon Is Teething,Simulation,Pet raising,7,1,2,1,2,1
+979,Snail Mail Snail,Simulation,Pet raising,7,1,2,1,2,1
+980,"Old Dog, New Home",Simulation,Pet raising,6,1,2,1,1,1
+981,Bakery Before Dawn,Simulation,Cooking or time management,9,2,2,2,1,2
+982,Soup Kitchen Symphony,Simulation,Cooking or time management,8,2,2,1,1,2
+983,Food Truck on a Ferry,Simulation,Cooking or time management,7,1,2,1,1,2
+984,Wizard's Canteen,Simulation,Cooking or time management,7,1,2,1,1,2
+985,Lunchbox Rush,Simulation,Cooking or time management,7,1,2,1,2,1
+986,Balloon Surveyor,Simulation,Flight and vehicle sims,9,2,2,2,1,2
+987,Snowplow Dispatch,Simulation,Flight and vehicle sims,8,2,2,1,1,2
+988,Night Tram,Simulation,Flight and vehicle sims,7,1,2,1,1,2
+989,Bush Pilot Post,Simulation,Flight and vehicle sims,6,1,2,1,1,1
+990,Deep Sub Taxi,Simulation,Flight and vehicle sims,6,1,2,1,1,1
+991,Expert Swap,Party,Trivia and quiz,9,2,2,2,1,2
+992,Confidence Ladder,Party,Trivia and quiz,8,2,2,0,2,2
+993,Family Archive Quiz,Party,Trivia and quiz,7,1,2,1,2,1
+994,Wrong on Purpose,Party,Trivia and quiz,7,1,2,0,2,2
+995,Map Pin Showdown,Party,Trivia and quiz,7,1,2,0,2,2
+996,Orchestra Impostor,Party,Hidden traitor,9,2,2,1,2,2
+997,Expedition Double,Party,Hidden traitor,9,2,2,2,1,2
+998,The Sourdough Saboteur,Party,Hidden traitor,8,2,2,1,1,2
+999,Lighthouse Mutiny,Party,Hidden traitor,8,2,2,1,1,2
+1000,The Friendly Ghost Problem,Party,Hidden traitor,8,2,2,1,1,2
+1001,Festival Passport,Party,Minigame collections,8,2,2,2,1,1
+1002,Laundry Day Olympics,Party,Minigame collections,4,1,1,1,1,0
+1003,Tiny Office Party,Party,Minigame collections,4,1,1,1,1,0
+1004,Elevator Games,Party,Minigame collections,4,1,1,1,1,0
+1005,Grandpa's Toolbox,Party,Minigame collections,4,1,1,1,1,0
+1006,Banquet,Party,Trick-taking card games,9,2,2,1,2,2
+1007,Gossip Hearts,Party,Trick-taking card games,9,2,2,1,2,2
+1008,Tidewater Tricks,Party,Trick-taking card games,8,2,2,1,1,2
+1009,Constellation,Party,Trick-taking card games,8,1,2,1,2,2
+1010,Bidding Frogs,Party,Trick-taking card games,7,1,2,0,2,2
+1011,Interpreter's Booth,Story,Visual novel,9,2,2,2,1,2
+1012,The Understudy's Diary,Story,Visual novel,8,2,2,2,1,1
+1013,Sisters of the Seed Library,Story,Visual novel,6,1,2,1,1,1
+1014,Last Summer at Pier Nine,Story,Visual novel,6,1,2,1,2,0
+1015,The Night Editor,Story,Visual novel,5,1,2,1,1,0
+1016,The Lighthouse Year,Story,Romance,9,2,2,2,2,1
+1017,Rival Florists,Story,Romance,7,1,2,1,2,1
+1018,The Cartographer and the Ferrywoman,Story,Romance,7,1,2,1,2,1
+1019,Second Movement,Story,Romance,6,1,2,1,2,0
+1020,Night Market Neighbors,Story,Romance,6,1,2,1,2,0
+1021,Low Tide Village,Story,Walking sim,8,2,2,2,2,0
+1022,Radio Towers,Story,Walking sim,7,1,2,2,2,0
+1023,The Seed Path,Story,Walking sim,6,1,2,1,2,0
+1024,The Empty Fairground,Story,Walking sim,6,1,2,1,2,0
+1025,Commute,Story,Walking sim,6,1,2,1,2,0
+1026,Stand-In,Story,Filmed interactive movie,8,2,2,2,1,1
+1027,Ferry Crossing,Story,Filmed interactive movie,8,2,2,2,1,1
+1028,The Dinner Toast,Story,Filmed interactive movie,7,2,2,1,1,1
+1029,Door Camera,Story,Filmed interactive movie,7,2,2,2,0,1
+1030,"Call Center, Midnight",Story,Filmed interactive movie,6,1,2,1,1,1
