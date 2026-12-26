@@ -1,0 +1,489 @@
+Idea ID,App idea,Primary category,Rating as written (out of 10),Rating of this pitch,How it reached 8,Pitch
+1,Ruling Pending,Review & verification,8,8,As written,Answers playtest rules questions from the draft and logs gaps.
+2,Kitchen Witness,Ideation & creation,8,8,As written,Turn a filmed family recipe into steps tied to moments.
+3,Quote by Memory,Comparison & decision-making,9,9,As written,Price a commission from your three most similar past jobs.
+5,Reader at Chapter Four,Review & verification,8,8,As written,"See what a reader knows by a given chapter, with cited clues."
+6,The Almost Sale,Tracking & reflection,9,9,As written,Count requests a seller couldn’t fill.
+7,Save Point for Makers,Organization & retrieval,9,9,As written,A photo and voice note to resume a project.
+8,Model Taste Test,Comparison & decision-making,6,8,Core idea changed,Rerun your own saved tasks automatically when a new model appears and report only real changes.
+9,Which Take?,Comparison & decision-making,7,8,"Reworked, same core",Bands blind-vote section by section and get a comp map showing which take won each part.
+10,Side Door Atlas,Organization & retrieval,9,9,As written,Shared memory of venue load-in doors and keys.
+11,One Oven,Planning & scheduling,8,8,As written,Fit a meal across racks and burners.
+12,Will It Turn?,Review & verification,7,8,"Reworked, same core","Test whether furniture fits your whole route, door by door, and save the route for every later purchase."
+13,The Last Box,Organization & retrieval,8,8,As written,Pack the first-night essentials where you’ll find them.
+14,Spare Tile,Coordination & handoffs,6,8,"Reworked, same core","A building keeps its own leftover-material shelf, so residents find matching tile, paint and fittings downstairs."
+15,Hang It Once,Planning & scheduling,5,8,"Reworked, same core","Plan a gallery wall from your actual frames, print nail templates, and replan when you add one without rehanging all."
+16,Seedling Exchange,Coordination & handoffs,6,8,"Reworked, same core","Pledge sowing in spring and the group plans who grows what, so surplus is spoken for before it sprouts."
+17,Last Train Dinner Club,Planning & scheduling,7,8,"Reworked, same core",A standing dinner group sets home-by times once and gets this month’s spot that keeps everyone through dessert.
+18,House-Sitter View,Coordination & handoffs,8,8,As written,Instructions pinned to objects in photos.
+19,Sun Patch,Tracking & reflection,4,8,Core idea changed,A plant-by-plant light log that recommends which pots to swap this month.
+20,Who Has the Roof Box?,Coordination & handoffs,7,8,"Reworked, same core",Shared gear with a photo checklist at each handoff and a calendar that routes it to the next user.
+21,Mic Plot,Planning & scheduling,8,8,As written,Plan who shares which wireless mic.
+22,Closing Bell,Planning & scheduling,7,8,Core idea changed,"Staff tap sellout times and customers reserve what usually runs out, shaping tomorrow’s bake."
+23,Pattern Tetris,Planning & scheduling,7,8,"Reworked, same core",A remnant library that tells you which saved scraps can still yield the pattern piece you need.
+24,Second Trip,Workflow & automation,8,8,As written,Turn failed visits into booking questions.
+25,Proof Parade,Review & verification,7,8,Core idea changed,"A print approval where customers must sign off each changed item, building a record that settles reprint disputes."
+26,Case Price,Comparison & decision-making,8,8,As written,Compare supplier quotes by delivered cost.
+27,Strike List,Coordination & handoffs,7,8,"Reworked, same core",Stage photos become a destination-tagged checklist that also tracks which rentals are still unreturned.
+28,The Six-Foot Label,Review & verification,8,8,As written,Test exhibit wall text at true size and distance.
+29,Booth Walkthrough,Review & verification,7,8,"Reworked, same core","Rehearse a stall layout, then log real orders at each market and compare where you actually walked."
+30,The Other Side of the Wall,Organization & retrieval,8,8,As written,See behind drywall from pre-closing photos.
+31,"Same Bill, New Rules",Review & verification,7,8,"Reworked, same core","Keep a library of last month’s real invoices and replay every pricing proposal against it, naming who pays more."
+32,Ambiguity Arcade,Review & verification,8,8,As written,The smallest example where two readings of a requirement split.
+33,Demo Data Director,Ideation & creation,7,8,"Reworked, same core",Describe a story once and regenerate linked demo data that still fits after each schema change.
+34,Show Your Sample,Review & verification,8,8,As written,Surface the rows that complicate a claim.
+35,Interview Echo,Review & verification,7,8,Core idea changed,"For each finding, show who never mentioned it and who contradicted it."
+36,CSV Memory,Workflow & automation,7,8,Core idea changed,A shared quirk file per supplier that any importer can reuse and that warns when the supplier changes format.
+37,One-Glance Chart Test,Review & verification,5,8,Core idea changed,"Charts get a five-second test, then the app suggests one change and retests with fresh viewers."
+38,Clock Change Rehearsal,Planning & scheduling,7,8,"Reworked, same core",Watch your recurring calls and get warned weeks before a clock change pushes someone into an awful hour.
+39,Decision Expiry,Tracking & reflection,8,8,As written,Reopen a decision when its trigger actually happens.
+40,Screenshot Census,Review & verification,8,8,As written,Find help articles still showing an old screen.
+41,Almost Right,Learning & practice,9,9,As written,Problems where your reasoning works once and fails once.
+42,Mystery Dataset,Learning & practice,8,8,As written,Argue what hidden columns are.
+43,"Again, Slower",Learning & practice,8,8,As written,Unpack a missed joke at its timestamp.
+44,Yesterday’s City,Learning & practice,6,8,"Reworked, same core","A local society transcribes one directory street at a time, and walkers unlock finished blocks."
+45,Hand Odds,Comparison & decision-making,5,8,Core idea changed,A deckbuilder’s practice table that quizzes you on keep-or-mulligan and compares you with the odds.
+46,What Changed in the Pond?,Learning & practice,7,8,"Reworked, same core",Aligned weekly class photos with prediction cards that score students across a school year.
+47,Margin Reunion,Coordination & handoffs,6,8,"Reworked, same core","A book club’s paper margins, scanned and revealed chapter by chapter so discussion starts from overlaps."
+48,Repair Café Atlas,Organization & retrieval,8,8,As written,Searchable memory of past fixes.
+49,Practice the Join,Learning & practice,9,9,As written,Loop the boundary between two passages.
+54,House Rules Radio,Ideation & creation,6,8,"Reworked, same core","Yearly family commentary layered on the same film, so rewatching plays every past year at its moment."
+55,Edition of Eight,Ideation & creation,7,8,"Reworked, same core","A monthly friend zine with one question each, auto-laid out and saved as a growing shelf."
+57,Repaint the Postcard,Ideation & creation,7,8,"Reworked, same core","A monthly corner prompt draws local artists, with works unlocked only by standing there."
+58,The Family Crossword,Ideation & creation,4,8,Core idea changed,"Relatives submit clues as voice memories, and solving a word plays the story behind it."
+61,Page Turn,Workflow & automation,8,8,As written,Page breaks where a pianist has a free hand.
+62,Pin the Laugh,Review & verification,8,8,As written,Compare one joke’s laughs across rooms.
+63,Prop Passport,Organization & retrieval,7,8,Core idea changed,A low-budget crew’s camera compares the live prop with the last take and circles what differs.
+64,Cut to Time,Ideation & creation,9,9,As written,Audition three ways to lose exactly 47 seconds.
+65,Patch Recall,Organization & retrieval,8,8,As written,Rebuild a modular synth patch.
+66,The Next Word,Learning & practice,7,8,Core idea changed,A rehearsal partner that whispers the thought behind the line before the word itself.
+67,Comic Timing,Review & verification,7,8,"Reworked, same core",A cartoonist tests each new strip with a standing reader panel and learns which pacing habits land for them.
+68,Pattern in Repeat,Review & verification,6,8,Core idea changed,Simulate a textile repeat on sewn garments and flag where seams will break the motif.
+69,Say My Name First,Organization & retrieval,6,8,Core idea changed,Learners practice each recorded name and get a ready sheet of the ones they still miss.
+70,The Folded Book,Review & verification,5,8,"Reworked, same core","Preview any fold and binding as readers meet it, flagging every early reveal, and keep templates for later issues."
+71,Same Hole Twice,Coordination & handoffs,4,8,Only as a different product,"A resident’s alert when two published work notices hit their block weeks apart, with a ready letter."
+72,Caption Seat,Comparison & decision-making,7,8,"Reworked, same core","Deaf and hard-of-hearing theater-goers build a shared, dated record of caption views from real seats."
+73,Cold Shelf,Planning & scheduling,9,9,As written,Schedule pantry donations to fridge space.
+74,Split the Bunch,Coordination & handoffs,8,8,As written,Florists pool wholesale orders.
+75,One Bell Late,Planning & scheduling,4,8,Only as a different product,Parents enter their own morning chain and see which handoff breaks if a bell moves.
+76,Claim Check,Organization & retrieval,7,8,Core idea changed,"Owners prove a found item is theirs by drawing a hidden detail, checked against private photos."
+77,Shift Ring,Coordination & handoffs,8,8,As written,Find three-way shift trades.
+78,A Bench Every Block,Planning & scheduling,6,8,"Reworked, same core","Walkers who need rests save their own tested routes, with seats confirmed by each walk and the longest gap shown."
+79,Photo Detectives,Review & verification,7,8,"Reworked, same core","A weekly mystery detail from the archive, where each claim needs evidence and builds a solver’s track record."
+80,The Rain Map,Tracking & reflection,8,8,As written,"Mark where water pools first, storm after storm."
+81,Crooked Axis,Comparison & decision-making,6,8,"Reworked, same core",Digitize a chart with error bars that show how your axis choices change the conclusion you want to cite.
+82,Fit Library,Organization & retrieval,9,9,As written,Tested clearances per printer and spool.
+83,Where We Looked,Tracking & reflection,6,8,Core idea changed,"Volunteers get the least-visited square as today’s mission, with empty results counted."
+84,Backyard Sky Window,Planning & scheduling,5,8,Core idea changed,A club matches members’ skylines so whoever can see tonight’s target hosts.
+85,Translation in Place,Review & verification,7,8,Core idea changed,"Translators flag any string where no option fits, sending designers a ranked list of layouts to widen."
+86,Why Did Tuesday Change?,Review & verification,8,8,As written,Click a revised number to see what moved it.
+87,Table Proof,Review & verification,8,8,As written,Trace each claimed figure back to its source table.
+88,Find That Noise,Organization & retrieval,8,8,As written,Search field recordings by description.
+89,Puzzle Heatmap,Review & verification,8,8,As written,"Watch where test solvers stall, then retest a clue."
+90,Parts on Hand,Comparison & decision-making,5,8,Core idea changed,Club members pool parts for monthly build challenges solvable only by borrowing.
+91,Room Draw,Comparison & decision-making,5,8,Core idea changed,"Split rooms and chores together, with a trade window after the first night."
+92,Measure My Favorite,Comparison & decision-making,6,8,Core idea changed,Sellers answer measurement requests generated from your best-fitting garment.
+93,Puzzle Tray,Comparison & decision-making,7,8,"Reworked, same core","Photograph the tray once, then get candidates for any gap, only as large a hint as you ask for."
+94,Mixed Doubles,Planning & scheduling,7,8,Core idea changed,Track who actually enjoyed which matchups and build next week’s rounds from that.
+95,Meet at Mile Three,Planning & scheduling,8,8,As written,"Two runners, different distances, shared finish."
+96,Negative Match,Organization & retrieval,8,8,As written,Pair old prints with their negatives.
+97,Row Recovery,Organization & retrieval,8,8,As written,Work out which knitting row you’re on.
+98,The Missing Issue,Organization & retrieval,7,8,Core idea changed,Collectors’ wish lists become cards friends can scan at fairs to claim a find for them.
+99,Open House Replay,Comparison & decision-making,7,8,"Reworked, same core","House hunters sketch from memory and get a revisit list, then compare homes by what each forgot."
+100,Fridge Magnet Radio,Coordination & handoffs,5,8,"Reworked, same core","Tap tags around the house to hear family audio tied to that spot, using phones they already own."
+102,Yearbook for Objects,Ideation & creation,7,8,"Reworked, same core","A move-out or office yearbook with private nominations and a printed keepsake, rerun each year."
+110,Unfinished Business,Ideation & creation,7,8,"Reworked, same core",A monthly blind swap of abandoned sketches with a reveal night and credit history.
+111,Shortcut Truce,Review & verification,5,8,Core idea changed,A team’s shortcut registry that checks a new release for clashes with the tools customers run.
+112,Why Is the Light On?,Review & verification,5,8,Core idea changed,A household switchboard where anyone asks why something happened and votes to change that rule.
+113,Restore Drill,Review & verification,8,8,As written,Monthly practice recovering a real file.
+114,The Deleted Paragraph,Organization & retrieval,8,8,As written,Search what you cut from drafts.
+115,Retire This Address,Organization & retrieval,6,8,"Reworked, same core",A closing-account checklist that keeps watching the old inbox and flags any service you missed for a year.
+116,Snooze Until It Matters,Organization & retrieval,8,8,As written,Bookmarks that return when their condition arrives.
+117,Explain This Folder,Organization & retrieval,8,8,As written,A cited reconstruction of an old project folder.
+118,Export Inspector,Review & verification,7,8,"Reworked, same core",Check your services’ exports every quarter and get told what silently stopped being included.
+119,One-Thumb Map,Review & verification,6,8,"Reworked, same core",A team builds a reach library from real users and every new screen is checked against it automatically.
+120,File Format Field Trip,Learning & practice,7,8,"Reworked, same core",A daily break-the-file puzzle where you predict which byte changes what.
+121,Questionnaire Dry Run,Review & verification,7,8,"Reworked, same core",Walk every survey route with fictional respondents and rerun the same set after each edit to see what broke.
+122,Disagreement Deck,Coordination & handoffs,6,8,Core idea changed,Each settled coding dispute becomes a rule card that quizzes new coders on the hard cases.
+123,Pause Here,Learning & practice,6,8,Core idea changed,"Students record their own demonstration with pauses, and classmates predict each other’s outcomes."
+124,My Words First,Ideation & creation,8,8,As written,Event phrase boards for speech-device users.
+125,Touch Diagram,Ideation & creation,7,8,"Reworked, same core","A teacher turns a diagram into numbered tactile layers, with matching audio per layer, reusable across classes."
+126,Caption Soundcheck,Review & verification,9,9,As written,Rehearse names and terms through your transcription provider.
+127,Indexer's Desk,Organization & retrieval,6,8,Core idea changed,"Authors index while drafting, and each term stays attached to its passage through every edit."
+128,Notebook Shuffle,Review & verification,6,8,Core idea changed,A shared notebook check that tells a reader which published numbers reproduce on a clean machine.
+129,Ear Before Eye,Learning & practice,8,8,As written,"Pick a fingering by sound, then learn it."
+130,Question Inheritance,Coordination & handoffs,8,8,As written,Classes hand down an open question.
+131,Second Serve,Learning & practice,8,8,As written,Reveal which serve habits get read.
+132,Spare Lane,Planning & scheduling,9,9,As written,Spot swim groups colliding at the wall.
+133,Tailwind Ticket,Planning & scheduling,7,8,"Reworked, same core","Each weekend, get the one-way ride home by train that today’s wind favors, within your distance."
+134,See Them Twice,Planning & scheduling,7,8,"Reworked, same core",A race-day cheering plan that updates from the runner’s actual splits and tells you when to leave each spot.
+135,Kit Clash,Review & verification,8,8,As written,Catch hard-to-tell team kits before match day.
+136,Split Call,Learning & practice,7,8,"Reworked, same core",Coaches drop cues on a course map that play by location and improve from runners’ replies.
+137,Next Tide Out,Planning & scheduling,7,8,"Reworked, same core","A regulars’ photo log of one beach, showing what it looked like at this tide after similar weather."
+138,Hold by Hold,Learning & practice,5,8,Core idea changed,Climbers log where they fell on a problem and get beta from someone who fell there and then sent it.
+139,What I Wore at 40°,Tracking & reflection,7,8,Core idea changed,A running club’s verdicts matched to runners who feel temperature the way you do.
+140,Sideline Sync,Workflow & automation,4,8,Core idea changed,"Parents each get an edit featuring their own child, cut automatically from everyone’s footage."
+141,Slide Catcher,Organization & retrieval,6,8,"Reworked, same core",Tap during talks; your moments and notes line up with whichever deck or recording arrives later.
+142,Pin to the Hem,Coordination & handoffs,9,9,As written,Fitting notes tied to tagged garments.
+143,One Song Each,Planning & scheduling,7,8,"Reworked, same core","Guests name who each song gets dancing, and the DJ works the clusters live as the room changes."
+144,Crowd Chorus,Coordination & handoffs,7,8,"Reworked, same core",A reusable show kit that teaches each section its part by seat code and cues them live.
+145,Trade Five Minutes,Coordination & handoffs,4,8,Core idea changed,"Attendees post a stuck problem, and three-person help circles form at the next break."
+146,Last Chair,Coordination & handoffs,4,8,Core idea changed,"Regulars leave standing rules, and a freed slot books the best match automatically with one confirmation."
+147,Rain Check RSVP,Planning & scheduling,7,8,"Reworked, same core",One invite holds both plans and switches everyone automatically at your forecast cutoff.
+148,Show Clock,Planning & scheduling,6,8,Core idea changed,"A live event’s shared clock where each presenter sees how many seconds to drop, from cuts they pre-chose."
+149,Pack It Back,Workflow & automation,9,9,As written,Reverse-order crate packing photos.
+150,Table for Quiet,Comparison & decision-making,5,8,Core idea changed,"Diners rate whether they could hear each other, per table, for people with hearing loss."
+151,Sourdough Family Tree,Tracking & reflection,8,8,As written,Trace a shared starter’s descendants.
+152,Wait for the Glue,Planning & scheduling,9,9,As written,Sequence drying jobs through two presses.
+153,First Play,Planning & scheduling,8,8,As written,Everything needed before a gift can be played with.
+154,Made of These,Learning & practice,7,8,"Reworked, same core","Model makers publish tappable builds, and viewers guess each source object before the reveal."
+155,Pantry Draft,Coordination & handoffs,7,8,"Reworked, same core",A shared-house move-out and trip-end draft that respects who travels how and what spoils first.
+156,The Opening Paragraph Club,Comparison & decision-making,6,8,"Reworked, same core","A weekly blind first page at the library, building each reader’s taste record and borrow list."
+158,Side B Society,Coordination & handoffs,8,8,As written,Play the sides friends never finished.
+161,Upgrade Zoo,Review & verification,8,8,As written,Open old saved projects with each new release.
+162,Two Cursors,Review & verification,7,8,"Reworked, same core","Record offline conflicts as tests that run on every release, with a plain picture of who lost which edit."
+163,"Example, My Way",Workflow & automation,5,8,Core idea changed,A docs site where each example is tested against your project and marked as passing or failing.
+164,Empty State Deck,Review & verification,8,8,As written,Deal awkward but ordinary data into a prototype.
+165,Round Trip,Review & verification,8,8,As written,Show what a file conversion lost.
+166,Filter by Example,Workflow & automation,8,8,As written,A readable search filter from examples.
+167,Wait Budget,Review & verification,7,8,"Reworked, same core","Rerecord the same task each release and see whether waiting, working or puzzling grew."
+168,Command Vocabulary,Workflow & automation,8,8,As written,Add the words users tried to the command palette.
+169,The Uninstall Note,Tracking & reflection,6,8,"Reworked, same core",Plugin authors get the one sentence behind each removal and can invite those people back when fixed.
+170,Download Diet,Review & verification,6,8,Core idea changed,Weigh every new release against the last and name the change that added each megabyte.
+171,Pickup Booth,Workflow & automation,7,8,Core idea changed,A solo narrator’s tool that matches pickup tone and room noise to the original take.
+172,Back Issue,Tracking & reflection,9,9,As written,Track promises a magazine made to readers.
+173,Correction Radius,Review & verification,8,8,As written,Find everywhere a corrected figure also appeared.
+174,Panel Path,Review & verification,7,8,"Reworked, same core","Readers tap bubbles on each new page, and the artist builds a personal rulebook of layouts that confuse."
+175,Quote Handle,Organization & retrieval,7,8,Core idea changed,A show’s quote vault that warns when a clip was already used and whether the speaker approved it.
+176,Edition Bridge,Coordination & handoffs,8,8,As written,Map bars between score editions.
+177,A Character Wouldn’t Say That,Review & verification,9,9,As written,Flag dialogue that departs from a character’s voice.
+178,Print Run Ledger,Tracking & reflection,8,8,As written,Know where every numbered print is.
+179,Crowdfund Collator,Workflow & automation,6,8,Core idea changed,A packing station that photographs each box against the backer’s promises to settle missing-item claims.
+180,The Unseen Exhibition,Review & verification,8,8,As written,Check an audio tour with the images hidden.
+181,Crate Deposit,Tracking & reflection,7,8,Core idea changed,"Restaurants confirm crate counts by photo at handoff, with a running balance both sides see."
+182,Peach Clock,Tracking & reflection,8,8,As written,Sample ripeness by crate and sell to the right day.
+183,Same Dye Lot,Organization & retrieval,8,8,As written,Find remnants from a past upholstery job.
+184,Carton Math,Planning & scheduling,8,8,As written,Pack orders into boxes you already own.
+185,Found Together,Organization & retrieval,6,8,"Reworked, same core",Fossil clubs photograph split finds with a shared mark so matching halves can be found across collections.
+186,Label Cousins,Review & verification,7,8,"Reworked, same core","Curators build a shared, confirmed hand-by-hand label library that ranks look-alikes and shows the evidence."
+187,Menu Half-Life,Planning & scheduling,9,9,As written,See what each special leaves over.
+188,The Relief Shift,Planning & scheduling,9,9,As written,Who has actually done each shop task.
+189,Repair or Retire,Comparison & decision-making,6,8,Core idea changed,"Tool borrowers report symptoms by voice, and the library sees which unit is about to fail."
+190,Pan Swap,Planning & scheduling,6,8,Core idea changed,Log how each swapped bake turned out and get timing corrections for your own oven and pans.
+191,Take Turns First,Coordination & handoffs,6,8,"Reworked, same core","Families mark wants privately across many estate items, with turns that stay fair over several sessions."
+192,Freezer Exchange,Coordination & handoffs,6,8,"Reworked, same core",A monthly swap that balances effort and servings across households and remembers what each family finished.
+193,Open This Bin in October,Organization & retrieval,8,8,As written,Hand-me-downs surface when they’ll fit.
+194,Cue Cards for Dogs,Coordination & handoffs,8,8,As written,Show a walker the household’s dog cues.
+195,My Side of the Plane,Comparison & decision-making,5,8,Core idea changed,"During the flight, an offline guide times when your chosen landmark reaches your window."
+196,Pack Verdict,Tracking & reflection,8,8,As written,Build packing lists from what you really wore.
+197,Shared Charger,Planning & scheduling,7,8,Core idea changed,Neighbors trade charging priority with tokens earned by yielding.
+198,Which Walter?,Review & verification,8,8,As written,Separate same-named ancestors with side-by-side evidence.
+199,The Actual Shelf Order,Workflow & automation,7,8,Core idea changed,"Households pool walk paths, so a first visit to a store already has an ordered list."
+200,Dinner Without the Translator,Learning & practice,7,8,"Reworked, same core","Family object words in relatives’ voices, returned as short games at the next meal."
+202,Branching Bedtime,Ideation & creation,7,8,"Reworked, same core","Relatives add one new branch each week, so the story keeps growing as the child chooses."
+203,Birdsong Blind,Learning & practice,8,8,As written,Share the note that gave a species away.
+204,Split Practice,Learning & practice,7,8,"Reworked, same core","Mark a miss once and get every past attempt at that spot side by side, with success rate over time."
+205,Print-and-Play Collator,Workflow & automation,5,8,Core idea changed,"After a playtest, print only the changed cards, placed to slot back into the old deck."
+206,Double Feature Treaty,Ideation & creation,6,8,"Reworked, same core","A standing film-night ritual where each pick must connect to the last, with a ticket-stub archive."
+208,Sample Chain,Ideation & creation,7,8,"Reworked, same core",A weekly one-change sound relay whose reveal plays every mutation in order.
+209,Gallery of Almost,Ideation & creation,8,8,As written,Guess the direction an artist took.
+210,Will We Finish?,Planning & scheduling,8,8,As written,"Which games fit tonight, from your own times."
+411,Commitment Preview,Planning & scheduling,9,9,As written,Lay a new commitment over your last eight weeks.
+412,Three Finish Lines,Planning & scheduling,8,8,As written,Find the work all deadline versions share.
+413,Last Good Stopping Point,Planning & scheduling,9,9,As written,What you can finish and put away in time.
+414,Conditional RSVP,Coordination & handoffs,9,9,As written,Find which conditional yeses work together.
+415,Last Day to Start,Planning & scheduling,7,8,"Reworked, same core","Save lead times you’ve actually experienced, so each new event’s start dates come from your own suppliers."
+416,Plan B Trigger,Planning & scheduling,9,9,As written,A fallback with its switch date.
+417,Estimate Replay,Tracking & reflection,8,8,As written,See your past actuals before estimating again.
+418,Before You Book,Comparison & decision-making,8,8,As written,Compare appointment combinations by total time away.
+419,Ready to Start,Planning & scheduling,7,8,Core idea changed,A home project board where prerequisites are confirmed by photo from whoever handles them.
+420,Calendar Fragments,Comparison & decision-making,7,8,"Reworked, same core",Test each new meeting against your longest focus block and suggest the slot that breaks least.
+421,Someone Offered,Organization & retrieval,9,9,As written,Offers of help resurface when you need them.
+422,Physical Outbox,Organization & retrieval,8,8,As written,One card of things that should leave with you.
+423,The Call Packet,Organization & retrieval,8,8,As written,Everything for your next customer-service call.
+424,File by Example,Workflow & automation,7,8,Core idea changed,"Folder rules a whole team can read, test on old files and dispute before they run."
+425,Screenshot With a Verb,Organization & retrieval,7,8,Core idea changed,"Each screenshot gets a verb and an expiry, and unacted ones face a weekly yes-or-delete."
+426,Answer Shelf,Organization & retrieval,7,8,Core idea changed,"Each saved answer is tied to facts that expire, and outdated ones are flagged before reuse."
+427,Mail on the Mat,Coordination & handoffs,8,8,As written,Track who handled physical mail.
+428,The Parts That Fit,Organization & retrieval,8,8,As written,Remember which refills worked.
+429,Source Slip,Organization & retrieval,7,8,Core idea changed,"When a source page changes, every slide and document using that figure is flagged."
+430,Version Sent,Tracking & reflection,9,9,As written,Know who received the version with the error.
+431,Reply Receipt,Workflow & automation,8,8,As written,Follow up only on unanswered questions.
+432,Almost Agreed,Review & verification,9,9,As written,Compare what each person thinks was just decided.
+433,Since Your Last Shift,Coordination & handoffs,9,9,As written,Only what changed since you were last in.
+434,Hand Back,Coordination & handoffs,8,8,As written,Delegated decisions return to their owner.
+435,Automation Break-Even,Comparison & decision-making,4,8,Core idea changed,Revisit each automation monthly and record whether it saved what you predicted.
+436,While It’s Out,Workflow & automation,8,8,As written,Batch jobs by the tool already set up.
+437,What Needs Reapproval?,Review & verification,8,8,As written,Show which approved decisions changed.
+438,Delegation Rehearsal,Review & verification,9,9,As written,Find the first case a handoff note doesn’t cover.
+439,Still Worth Meeting?,Coordination & handoffs,6,8,Core idea changed,A recurring meeting cancels itself unless someone adds an unanswered question by a cutoff.
+440,The Waiting Line,Planning & scheduling,9,9,As written,Sort work by who is waiting on whom.
+441,Have We Pitched This?,Organization & retrieval,7,8,"Reworked, same core",A team idea archive that interrupts a new brief with its closest relative and why it stopped.
+442,Workaround Diary,Tracking & reflection,8,8,As written,Turn homemade fixes into product leads.
+443,Change One Constraint,Ideation & creation,6,8,"Reworked, same core",A concept board that flips one assumption a day and keeps the variants that survive a test.
+444,Borrow the Mechanism,Ideation & creation,7,8,"Reworked, same core",A tagged library of how clever systems work that proposes one against your current problem.
+445,Keep This Part,Organization & retrieval,6,8,"Reworked, same core","Shelving an idea takes one minute and saves its reusable parts, which surface inside new briefs."
+446,Cheapest Thing to Learn,Planning & scheduling,6,8,"Reworked, same core",An assumption board that nags for one tiny test a week and records what each result changed.
+447,Blind Shortlist,Comparison & decision-making,5,8,Core idea changed,"Teams rank ideas in pairs, then bet on which will survive testing and score their judgment."
+448,Point at the Part,Organization & retrieval,7,8,Core idea changed,"Teammates vote on the pinned details themselves, producing a brief of agreed parts."
+449,The Empty Square,Ideation & creation,6,8,"Reworked, same core",An idea map that shows gaps and hands you one empty cell to fill each week.
+450,The One I Remembered,Review & verification,8,8,As written,See which ideas people still recall a week later.
+451,Who Gets Tuesdays?,Coordination & handoffs,6,8,"Reworked, same core",Shared rooms with private requests and a fairness ledger that decides who yields next.
+452,Actual Return Day,Planning & scheduling,7,8,"Reworked, same core","Mark your real errand days once, and every purchase’s reminder lands on your last usable one."
+453,Before I Buy It,Comparison & decision-making,8,8,As written,Tap each time you’d have used a tempting purchase.
+454,Help That Helps,Coordination & handoffs,5,8,Core idea changed,"A helper offers a skill and two windows, and the household only says yes or no."
+455,The Good Saturday File,Organization & retrieval,8,8,As written,Retrieve days you already know you enjoy.
+456,One More Wear,Organization & retrieval,8,8,As written,Track clothes worn but wearable again.
+457,Refill Rhythm,Tracking & reflection,6,8,Core idea changed,"Plan trips and sitters from depletion dates, producing a note saying what will run out."
+458,The Noisy Hour,Coordination & handoffs,8,8,As written,Find noise-friendly windows.
+459,Host Notes for Next Time,Tracking & reflection,7,8,"Reworked, same core","Notes captured by a next-morning prompt, resurfacing when you plan the next gathering."
+460,Soft Restart,Planning & scheduling,9,9,As written,Decide ahead what happens when routines slip.
+461,Review Traffic,Coordination & handoffs,8,8,As written,Trade review slots before a pileup.
+462,Choose Your Thursday,Comparison & decision-making,7,8,"Reworked, same core",A shared week builder that records what each person dropped and surfaces the real disagreements.
+463,Handoff Clock,Planning & scheduling,9,9,As written,Work back through each contributor’s local hours.
+464,Buy the Missing Piece,Comparison & decision-making,9,9,As written,Rank purchases by the projects they unblock.
+465,Question Parking Meter,Planning & scheduling,8,8,As written,Questions with a date they stop mattering.
+466,Scope Swap,Comparison & decision-making,9,9,As written,Approve added work together with what it displaces.
+467,Pencil Holds,Workflow & automation,8,8,As written,Release linked tentative bookings together.
+468,Launch in Waves,Planning & scheduling,8,8,As written,Size invitations to support capacity.
+469,The Last Free Exit,Planning & scheduling,9,9,As written,See when changes stop being free.
+470,Buffer Book,Tracking & reflection,6,8,"Reworked, same core","A visible surprise budget that every collaborator draws from, with a forecast of when it runs out."
+471,Paste Sequence,Workflow & automation,5,8,Core idea changed,"Record a transfer between two systems once, then check each pasted field landed correctly."
+472,Sample Before All,Review & verification,6,8,Core idea changed,Generate the nastiest test files for any batch rule and keep them as your personal stress set.
+473,Upload Envelope,Workflow & automation,9,9,As written,Fit a submission under portal limits.
+474,Clean Column Copy,Workflow & automation,5,8,Core idea changed,Copy a quote from a paper with its page citation and a link back to the highlighted spot.
+475,Notes That Stick to Rows,Workflow & automation,9,9,As written,Keep annotations across weekly exports.
+476,Split This Workbook,Workflow & automation,6,8,Core idea changed,Send each recipient their slice and merge their edits back with conflicts shown.
+477,Offline Dress Rehearsal,Review & verification,8,8,As written,Preview your itinerary with no signal.
+478,Timesheet Receipts,Tracking & reflection,6,8,Core idea changed,An end-of-day three-question recap that learns client work from your corrections and keeps data local.
+479,Poster to Calendar,Workflow & automation,6,8,Core idea changed,A community calendar where one person’s flyer scan is checked once and followed by everyone.
+480,Make This Blank Again,Workflow & automation,9,9,As written,Turn a finished document back into a template.
+481,Proof of Done,Review & verification,8,8,As written,Agree on a good example and a near miss first.
+482,Promise Verbs,Review & verification,8,8,As written,Separate real commitments from maybes in call transcripts.
+483,Where It Snags,Tracking & reflection,8,8,As written,Capture the exact step where a routine stalls.
+484,Exception Drawer,Tracking & reflection,9,9,As written,Record one-off exceptions with reasons and expiry.
+485,Agenda by Attendance,Planning & scheduling,8,8,As written,Order topics so specialists can leave.
+486,What the New Person Missed,Organization & retrieval,7,8,"Reworked, same core","Each decision auto-builds a three-item packet, and newcomers’ questions improve it for the next one."
+487,Review Lanes,Coordination & handoffs,7,8,"Reworked, same core","Assign each reviewer a lens, highlight uncovered parts of the document, and reuse lanes per document type."
+488,Two Sources Disagree,Review & verification,8,8,As written,Surface conflicting details across event documents.
+489,Last Used Successfully,Tracking & reflection,9,9,As written,Show when a procedure last actually worked.
+490,The Swap Includes What?,Coordination & handoffs,7,8,"Reworked, same core",Rotation swaps with explicit terms that update the whole future schedule correctly.
+491,Replace One Panel,Ideation & creation,8,8,As written,Collaborators swap one storyboard moment.
+492,Productive Contradictions,Ideation & creation,7,8,"Reworked, same core",Scan interview notes for opposing wishes and track which briefs actually resolved them.
+493,Start With the Output,Ideation & creation,6,8,"Reworked, same core","Sketch the message or receipt first, then get the list of data it silently requires."
+494,Thirty Seconds Each,Review & verification,6,8,Core idea changed,"Demo viewers tap confusion, then record ten seconds explaining, stitched into a fix list."
+495,Prompt Slips,Ideation & creation,6,8,"Reworked, same core",A pocket jar of your own observations that deals three when you sit down to create.
+496,Interview Forks,Planning & scheduling,6,8,"Reworked, same core",A live branching guide that records which forks fired and improves the next interview from what surprised you.
+497,Shuffle the Outline,Review & verification,8,8,As written,Readers reorder sections to reveal missing prerequisites.
+498,Edit Fingerprint,Tracking & reflection,8,8,As written,Learn your editing preferences from accepted changes.
+499,Elastic Talk,Learning & practice,9,9,As written,Rehearse optional cuts to a talk.
+500,"Same Tool, Different Problem",Ideation & creation,7,8,"Reworked, same core",A recurring team warm-up that collects private problem guesses and files the surprises.
+501,Camp Coverage,Planning & scheduling,8,8,As written,Find the uncovered childcare hours.
+502,Already at Grandma’s,Organization & retrieval,9,9,As written,Inventory of a second household.
+503,The Whole Chore,Coordination & handoffs,6,8,Core idea changed,"Each chore carries the notices and know-how with it, and handing it over plays a short walkthrough."
+504,Gift Receipt Relay,Coordination & handoffs,6,8,"Reworked, same core","A tag holding receipt, return window and size notes that stays sealed until the date you pick."
+505,Laundromat Load Builder,Planning & scheduling,8,8,As written,Assign piles to free machines.
+506,The Second Showing,Planning & scheduling,8,8,As written,Merge two private revisit lists.
+507,Counter Hours,Organization & retrieval,7,8,"Reworked, same core","Neighbors keep true hours for the specific desk or service, confirmed by the last person who used it."
+508,Split the Recipe Here,Planning & scheduling,9,9,As written,Mark where one dinner branches.
+509,Use the Pass,Planning & scheduling,7,8,"Reworked, same core","All your passes in one place, showing the true usable visits against your calendar each week."
+510,Cut Last,Review & verification,8,8,As written,Preview gaps before cutting curtains or shelves.
+511,Keep Both Paths Open,Planning & scheduling,8,8,As written,Choose courses that keep two majors alive.
+512,Can We Still Live Here?,Planning & scheduling,9,9,As written,See when a renovation removes essentials.
+513,The Deciding Question,Comparison & decision-making,7,8,"Reworked, same core","A decision sheet with ranges that names the one unknown worth a phone call, then updates."
+514,Room Exchange,Coordination & handoffs,7,8,"Reworked, same core",A booking board that finds safe two-way and three-way room swaps and moves them all at once.
+515,Switching Trial,Comparison & decision-making,6,8,"Reworked, same core","A side-by-side trial script reused for each tool change, scored by the people who do the jobs."
+516,Teardown First,Planning & scheduling,8,8,As written,Plan the exit before the setup.
+517,One Kit per Crew,Planning & scheduling,6,8,"Reworked, same core","Tag gear by what it can do, and the booking board assigns the only suitable unit first."
+518,Rotation Overlay,Planning & scheduling,6,8,Core idea changed,Friends on rotating shifts share only free patterns and get the next three dates all can meet.
+519,First Use,Planning & scheduling,8,8,As written,Catch skills used before they’re taught.
+520,Whole Packs Only,Planning & scheduling,9,9,As written,Plan with real pack sizes.
+521,Five Questions for the Expert,Coordination & handoffs,4,8,Core idea changed,"Questions are tied to decisions, and the answers show which decisions they unblocked."
+522,"One Email, Four Jobs",Coordination & handoffs,7,8,Core idea changed,A request becomes a fill-in reply where each colleague completes their own sentence.
+523,Duplicate With Followers,Workflow & automation,6,8,Core idea changed,"A QR on each piece of equipment shows open reports, so people join instead of refiling."
+524,Outdated Paper Check,Review & verification,7,8,Core idea changed,"Each printed sheet shows a change since your last read when scanned, and supervisors see who hasn’t."
+525,Code Crosswalk,Organization & retrieval,7,8,Core idea changed,Two partners share one mapping where each change needs both sides’ confirmation.
+526,Clean Rows First,Workflow & automation,7,8,"Reworked, same core",Drop in any bulk upload; good rows go through and bad ones get a fix-it form for their senders.
+527,Same Group Comparison,Comparison & decision-making,7,8,Core idea changed,Every metric claim gets a link showing which members drove it and who dropped out.
+528,Ask on the Drawing,Coordination & handoffs,6,8,Core idea changed,"Site photos anchor questions in the real room, carried forward to every new drawing revision."
+529,Cleared for This Use,Organization & retrieval,7,8,Core idea changed,"Contributors get one link to grant, limit or withdraw use of their photos, and layouts update."
+530,Smallest Screen in the Room,Review & verification,6,8,"Reworked, same core","Before each meeting, replay your slides at the back-row size and carry your fixes into the slide template."
+531,Folder Forwarding Address,Organization & retrieval,8,8,As written,Follow files after a reorganization.
+532,Scan Gap Finder,Review & verification,8,8,As written,Find missing or rotated pages in a big scan.
+533,Cable Kit,Planning & scheduling,6,8,"Reworked, same core","Keep your chargers inventoried once, then get the smallest bag for each trip’s overnight charging."
+534,Demo Bookmarks,Organization & retrieval,6,8,"Reworked, same core",A presenter’s set list of live app states that checks each still opens before the meeting.
+535,The Searchable Binder,Organization & retrieval,7,8,"Reworked, same core",Index shared physical binders with rescans that flag moved or missing pages and point to the right sleeve.
+536,Timecode Bridge,Workflow & automation,8,8,As written,Move review notes to a newer cut.
+537,Comments From Everywhere,Review & verification,8,8,As written,Line up reviewers’ edits and show clashes.
+538,Crop Contact Sheet,Ideation & creation,7,8,Core idea changed,"Set what must stay visible once, and every new size is checked and flagged automatically."
+539,Say the Revision,Ideation & creation,8,8,As written,Speak a better sentence and find the one it replaces.
+540,Mixed-Unit Scratchpad,Workflow & automation,5,8,Core idea changed,A job’s measurement sheet that flags impossible combinations and produces each supplier’s order units.
+541,Did They Say It First?,Review & verification,9,9,As written,Hear the question that preceded each customer idea.
+542,The Pitch Relay,Review & verification,8,8,As written,Pass a concept along and see what survives.
+543,Which Two Belong Together?,Comparison & decision-making,7,8,"Reworked, same core","Build a taste vocabulary from triads, then use it to screen new candidates."
+544,Who Set That Constraint?,Review & verification,8,8,As written,Separate client requirements from team assumptions.
+545,Search by Empty Space,Organization & retrieval,9,9,As written,Find images that fit a layout.
+546,Question Cut,Workflow & automation,7,8,"Reworked, same core",An interview sheet that ticks off questions already answered and suggests follow-ups from what was said.
+547,What Fits This Slot?,Organization & retrieval,9,9,As written,Match backlog pieces to real constraints.
+548,Whiteboard Rewind,Tracking & reflection,6,8,"Reworked, same core","Photos during workshops auto-align, and each moved note can be tagged with why it moved."
+549,"Two Jobs, One Frustration",Organization & retrieval,6,8,"Reworked, same core","Research notes are tagged by struggle, and a weekly view pairs unlike roles that share one."
+550,Name It in Context,Review & verification,7,8,"Reworked, same core","Drop a name into a kit of real contexts, gather quick reactions, and compare candidates on the same kit."
+551,Who Was There for That?,Workflow & automation,6,8,Core idea changed,"Trip expenses split by photo time and place, with people confirming which moments they joined."
+552,Already Included,Organization & retrieval,7,8,"Reworked, same core","Ask at the moment of paying and see which membership you hold already covers it, with the clause."
+553,Airport Ride Board,Coordination & handoffs,5,8,"Reworked, same core",A reunion’s live ride board that follows delayed flights and reshuffles cars by luggage and wait.
+554,Where’s the Original?,Coordination & handoffs,9,9,As written,Track who holds the signed paper.
+555,Catch It in the Act,Tracking & reflection,8,8,As written,Log intermittent faults for the technician.
+556,The Group Order Is Here,Coordination & handoffs,4,8,"Reworked, same core","Photograph the receipt, match boxes to orderers as they open, and settle the split in the same pass."
+557,Recipe in Residence,Organization & retrieval,8,8,As written,Kitchen-specific versions of one recipe.
+558,Who Took the Photo?,Review & verification,6,8,"Reworked, same core","A group album that shows who’s missing and prompts the right person during the event, not afterward."
+559,Room for the Punchline,Coordination & handoffs,7,8,"Reworked, same core",A toast planner that privately detects overlapping stories and times the whole set.
+560,The Long Table,Planning & scheduling,7,8,"Reworked, same core",A supper host’s seating memory that rotates neighbors across many dinners while honoring fixed seats.
+561,After Launch,Planning & scheduling,8,8,As written,Show a feature’s ongoing work before agreeing.
+562,Mounting Order,Planning & scheduling,7,8,"Reworked, same core",Mark what blocks what on the floor plan and get an install order that reshuffles when a delivery slips.
+563,Sound Bleed,Planning & scheduling,8,8,As written,Catch clashing festival sound.
+564,Peak Storage,Planning & scheduling,7,8,"Reworked, same core",Play a move or delivery plan day by day and see floor space overflow before you book.
+565,When We Need Hands,Coordination & handoffs,6,8,"Reworked, same core",A move planner that asks volunteers only for the windows that need their number of hands.
+566,Complete Sets First,Comparison & decision-making,9,9,As written,Choose which whole orders you can still deliver.
+567,Charge Rotation,Planning & scheduling,8,8,As written,Which devices to plug in now.
+568,Group Sizes That Work,Planning & scheduling,8,8,As written,Replan a workshop for actual turnout.
+569,Changeover Clock,Planning & scheduling,9,9,As written,Time whether a room can be reset.
+570,Which Line Should Move?,Comparison & decision-making,5,8,Core idea changed,"Guests self-report wait by QR, and staff see which single change to try tonight."
+571,The Motion on the Floor,Coordination & handoffs,6,8,"Reworked, same core",A committee screen that tracks amendments live and outputs the exact passed text with its history.
+572,What It Means Here,Organization & retrieval,5,8,Core idea changed,Spot an acronym used two ways in one project and ask the team to settle it.
+573,Watch One Happen,Learning & practice,8,8,As written,Sit in on a colleague’s real task.
+574,The Missing Delivery,Review & verification,7,8,Core idea changed,"Small businesses list what should arrive each day, and the sender gets the chase message first."
+575,Ready for Pickup,Coordination & handoffs,6,8,"Reworked, same core","Intake asks what the pickup will need, and reminds the customer to bring it."
+576,Quorum by Item,Planning & scheduling,8,8,As written,Which items can still be voted on.
+577,Line Item 47,Workflow & automation,6,8,Core idea changed,Learn a company’s claim rules from past rejections and warn before submitting.
+578,Overflow Shelf,Organization & retrieval,8,8,As written,Where surplus stock actually went.
+579,The Handover Question,Review & verification,8,8,As written,Incoming shifts name what they wished was recorded.
+580,One List Minus Another,Workflow & automation,7,8,Core idea changed,A saved chase list that reruns itself on new files and drafts reminders only to the newly missing.
+581,The Form I Sent,Organization & retrieval,8,8,As written,A dated copy of each submission.
+582,Locked Text Editor,Ideation & creation,9,9,As written,Protect approved wording while a model revises.
+583,Open It on Another Computer,Review & verification,6,8,Core idea changed,A handoff certificate: the recipient’s machine reports what’s missing straight to the sender.
+584,What Was Open Beside It?,Organization & retrieval,6,8,"Reworked, same core","A local-only, opt-in log of which files were open together, searched by what you remember seeing."
+585,Calendar Import Diff,Review & verification,8,8,As written,Preview changes before reimporting a schedule.
+586,The Address Window Test,Review & verification,7,8,"Reworked, same core",Save a proof set of your worst addresses and test every mail-merge template and envelope against it.
+587,Front Meets Back,Organization & retrieval,6,8,"Reworked, same core",A batch scanner helper for family archives that pairs sides and learns each writer’s hand.
+588,Before You Unplug,Organization & retrieval,7,8,"Reworked, same core",Keep a living photo map of each desk and rack that guides both rebuilding and later changes.
+589,What Changed in the ZIP?,Review & verification,5,8,Core idea changed,Compare a submission package with last round’s and list which reviewer requests are still unaddressed.
+590,Read This Column,Workflow & automation,5,8,Core idea changed,Turn a manual into a hands-free step reader that jumps to the right diagram by voice.
+591,Paragraph Auditions,Ideation & creation,8,8,As written,Try openings and endings in full context.
+592,Design the Escape Route,Ideation & creation,6,8,"Reworked, same core","Walk each flow as the person who pauses or declines, and track which exits still have no screen."
+593,What They Brought,Tracking & reflection,6,8,"Reworked, same core",A field kit that tags carried objects and clusters them across visits into unmet needs.
+594,Typo or Tradition?,Review & verification,8,8,As written,Check odd wording against the publication’s archive.
+595,Practice the Entrance,Learning & practice,9,9,As written,Drill starting cold from any mark.
+596,Specimen Words,Review & verification,6,8,Core idea changed,"Type testers report ugly pairs from real use, and the designer’s next proof is built from them."
+597,The Catch-Up Route,Planning & scheduling,8,8,As written,A short path back after absence.
+598,The Missing Example,Review & verification,8,8,As written,Find hard cases a course never demonstrates.
+599,Take It Out and Try,Review & verification,6,8,"Reworked, same core",Turn each interface element into an on-off experiment and keep a ledger of which ones earned their place.
+600,The Other Interpretation,Review & verification,6,8,"Reworked, same core",Test each sketch with before-and-after stories and track which visual habits keep misleading people.
+601,Rental Undo List,Organization & retrieval,8,8,As written,Photos and hardware locations for move-out.
+602,No Skinny Tiles,Planning & scheduling,5,8,Core idea changed,"Photograph your laid first row, check it against the plan, and correct drift before the glue sets."
+603,Opening Night Ears,Planning & scheduling,8,8,As written,Preview venue sounds before visiting.
+604,What’s Different Today?,Coordination & handoffs,9,9,As written,Highlight only the change in a routine.
+605,Left-Handed Lesson,Learning & practice,6,8,"Reworked, same core","A player that mirrors the hands but not the text, with crafters’ saved left-handed notes."
+606,Gift Truce,Coordination & handoffs,5,8,Core idea changed,A private gift history per person that warns of repeats across years and givers.
+607,Room Reset,Workflow & automation,8,8,As written,Overlay a photo to restore a room.
+608,The Mended Seam,Tracking & reflection,7,8,"Reworked, same core",A garment repair history that predicts the next wear point and what to reinforce.
+609,Wallpaper Matchbook,Planning & scheduling,6,8,"Reworked, same core","Plan strips around one room, see waste and seam placement, and save offcuts for later repairs."
+610,Read Aloud Together,Coordination & handoffs,8,8,As written,Sync page turns across editions.
+611,Porchlight,Communication & connection,5,8,Core idea changed,"A light that shows who’d welcome a call now and expires after twenty minutes, with no feed."
+612,The Developing Story,Media & discovery,6,8,Only as a different product,A personal tracker for one public question that shows which facts changed between your visits.
+613,Between Paydays,Money management,5,8,Only as a different product,"A manual cleared-money forecast for uneven income, with no bank link."
+614,On My Way,Mobility & navigation,4,8,Only as a different product,A commute plan that shows what one added stop costs and texts the person waiting.
+615,Open Shop,Workflow & automation,5,8,Core idea changed,"A repair status page customers approve from, built for one-person shops with no setup."
+616,Common Tongue,Communication & connection,5,8,Core idea changed,A family phrasebook built from mistranslations relatives correct together.
+617,Open Court,Communication & connection,5,8,Core idea changed,"A print-on-the-fence QR shows who’s coming to this court in the next hour, with no accounts."
+618,My Reference Browser,Organization & retrieval,6,8,Core idea changed,Share a trusted-source collection with a group and see which sources actually answered questions.
+619,Pocket Studio,Ideation & creation,6,8,Core idea changed,A band’s idea relay where each loop expires unless someone adds to it within a week.
+620,Counterspace,Coordination & handoffs,8,8,As written,What’s free to eat in a shared kitchen.
+621,Along the Way,Communication & connection,7,8,"Reworked, same core","Regular commutes overlap privately, and both get a walk-together invitation only on days it works."
+622,Company Welcome,Communication & connection,6,8,"Reworked, same core","A table tent with a QR timer lets any café offer talk, quiet company or chess without a partnership."
+623,Town Hall Amendments,Participation & civic life,6,8,"Reworked, same core",Follow one paragraph of your council’s public agenda and get only its changes and comment dates.
+624,The Neighborhood Budget Table,Participation & civic life,4,8,Core idea changed,A block picks one real street fix and costs trade-offs using published unit prices.
+625,Countertop Newsstand,Media & discovery,6,8,Only as a different product,One shop’s customers subscribe to its expiring last-batch notes by QR.
+626,The Local Bureau,Participation & civic life,3,8,Only as a different product,Residents pool one question a month and volunteers track the public records request.
+627,First Visit Friend,Communication & connection,7,8,"Reworked, same core",Clubs add one link that books a named host and reminds them to follow up after visit one.
+628,Whose Stop Is It?,Participation & civic life,4,8,Only as a different product,A report that drafts the message to each likely owner and tracks neighbor confirmations.
+629,Half-and-Half Lunch,Learning & practice,4,8,Core idea changed,A card deck for in-person language pairs that times each half and saves phrases to review.
+630,Four More Plates,Communication & connection,4,8,Core idea changed,"A block’s spare-plate board for neighbors who already know each other, with allergy cards."
+631,One Good Block,Commerce & exchange,4,8,Only as a different product,A sharpener’s existing customers rally neighbors with a link until a stop is worth making.
+632,Shelf for Hire,Commerce & exchange,3,8,Only as a different product,"A consignment ledger a shop and maker share by QR, showing weekly sell-through."
+633,The Pay Stub Test,Money management,9,9,As written,Check pay against agreed hours and rates.
+634,Piecework Payout,Money management,8,8,As written,Compare jobs by true hourly earnings.
+635,"Wanted, Exactly",Commerce & exchange,5,8,"Reworked, same core",A buyer’s measured wish list as a shareable card that thrift regulars and friends can answer with photos.
+636,The Staple Co-op,Commerce & exchange,4,8,Core idea changed,A splitting calculator and pickup checklist for one organizer’s existing group.
+637,Look Before I Buy,Commerce & exchange,6,8,Only as a different product,"A guided test script a remote buyer sends a seller, recorded in one unedited take."
+638,Errand Wallet,Money management,5,8,Only as a different product,"A shared errand card with budget, substitute questions and receipt photo, leaving payment to you."
+639,The Shop Next Door,Commerce & exchange,5,8,Only as a different product,Clerks on one street keep a shared “we have it” chat card with a referral tally.
+640,Try It for a Week,Commerce & exchange,3,8,Only as a different product,"A trial-diary app for anyone borrowing gear, ending in a buy-or-return verdict."
+641,Open Cut,Ideation & creation,7,8,"Reworked, same core","A documentary club’s weekly missing-shot list, claimed by location and cut into a monthly screening."
+642,Common Edition,Media & discovery,9,9,As written,A friends’ magazine with tradable pages.
+643,Parallel Reader,Learning & practice,6,8,Core idea changed,A shared margin where readers of one book leave the explanation that unstuck them on a sentence.
+644,Seminar of One,Learning & practice,6,8,"Reworked, same core",A question journal that makes you predict each source’s answer first and tracks how often you’re surprised.
+645,Exchange of Parts,Ideation & creation,5,8,"Reworked, same core","Musicians post songs with one open part and compare entries in place, with credits carried forward."
+646,Follow the Bassist,Media & discovery,4,8,Core idea changed,A friend group’s weekly listening trail where each pick must share one credit with the last.
+647,The Weekend Channel,Media & discovery,7,8,"Reworked, same core",Relatives queue clips and homemade intros into a weekly family broadcast with a rotating host.
+648,The Member Museum,Media & discovery,7,8,"Reworked, same core","A club’s monthly object theme, linking members’ short narrated exhibits through shared items."
+649,Do-Along TV,Learning & practice,4,8,Only as a different product,Attach timestamped question pins to any craft video for your own class.
+650,Open Studio Pass,Commerce & exchange,3,8,Core idea changed,"Artists post a weekly fork in a piece, followers predict the choice, and the reveal shows why."
+651,Transfer Practice,Mobility & navigation,7,8,"Reworked, same core","Riders record a transfer once, and anxious travelers rehearse it step by step with dated step-free notes."
+652,Trail Turnaround,Mobility & navigation,7,8,"Reworked, same core","Your own pace by steepness gives a live turnaround point for the last bus, even offline."
+653,Cargo Bike Atlas,Mobility & navigation,7,8,"Reworked, same core","Riders’ measured clearances on their regular delivery streets, filtered by their own bike and load."
+654,Rest Stop Network,Mobility & navigation,6,8,Only as a different product,"Couriers map water, toilets and outlets with last-confirmed times."
+655,Adaptive Gear Library,Commerce & exchange,5,8,Only as a different product,Users record their own equipment setups to show the next club or helper.
+656,Counter Copy,Communication & connection,5,8,Only as a different product,A food stall’s printable picture menu that builds an order on the customer’s own phone.
+657,Rolling Encores,Media & discovery,5,8,Only as a different product,A festival friend group shares live “running late” taps and recalculates what each can still catch.
+658,Away Team,Communication & connection,7,8,"Reworked, same core","A hosting ledger for amateur clubs that remembers who owes whom a pitch, keeper or meal."
+659,"Same Book, Different Formats",Media & discovery,7,8,"Reworked, same core",A reading group that checks each member’s edition first and sets stops by scene.
+660,Movement Menu,Tracking & reflection,6,8,Core idea changed,"Friends trade activity cards for short gaps, and each try is rated for the next person."
+661,Fit in Motion,Comparison & decision-making,7,8,"Reworked, same core","A wardrobe of short movement clips searchable by activity, such as cycling or floor sitting."
+662,The Next Haircut,Tracking & reflection,7,8,"Reworked, same core",Weekly photos find your best week and tell you when to book to return to it.
+663,Closet Casting,Ideation & creation,6,8,Core idea changed,A shopping hold that asks you to build three real outfits before the buy button unlocks.
+664,Palate Pairs,Learning & practice,6,8,"Reworked, same core",Guided blind pairs at home that map your taste and choose the next bag to test it.
+665,Scent in Three Acts,Tracking & reflection,7,8,"Reworked, same core",Timed prompts after spraying build a picture of which notes you still like at hour four.
+666,The Dog Decides,Tracking & reflection,8,8,As written,Learn preferences from choices your dog makes.
+667,Foster to Forever,Coordination & handoffs,8,8,As written,Animal routines handed to adopters.
+668,Play Rotation,Planning & scheduling,6,8,"Reworked, same core",A toy rotation that learns what your pet restarts after a rest and packs next week’s basket.
+669,My First Season,Media & discovery,5,8,Only as a different product,Fans write spoiler-stamped primers that unlock only up to the match you’ve seen.
+670,The Other Camera,Media & discovery,6,8,Only as a different product,"At your own club’s game, film one player and review their off-ball choices with a coach’s tags."
+671,Canon by Episode,Organization & retrieval,8,8,As written,A spoiler-safe fan guide.
+672,Picture Post Office,Communication & connection,5,8,Core idea changed,"A printable drawing postcard that a child records a message onto, scanned by the recipient."
+673,Toy Museum,Ideation & creation,7,8,"Reworked, same core","A family museum where each exhibit is re-narrated yearly, so parents hear the story change."
+674,Two-Home Wallet,Money management,6,8,Core idea changed,A calendar of obligations in two countries that warns when a transfer must leave to arrive in time.
+675,Home Again Mode,Coordination & handoffs,6,8,"Reworked, same core","Two-home families pin changes to rooms, shown only to the person who hasn’t seen them."
+676,Same Ingredient Here,Organization & retrieval,8,8,As written,Families abroad compare substitutes.
+677,The Second Gift,Tracking & reflection,8,8,As written,Revisit the question a donation was meant to answer.
+678,Giving Circle Desk,Coordination & handoffs,5,8,Core idea changed,"Applicants record one short answer, and members vote blind before seeing who else backed it."
+679,Pick Before Noon,Planning & scheduling,7,8,Core idea changed,A grower’s walk-and-talk ripeness notes become a picking list and a same-day surplus message to buyers.
+680,Field Memory,Organization & retrieval,9,9,As written,Land observations across seasons.
+681,Pendulum Bench,Learning & practice,4,8,Core idea changed,"Students bet on a result before filming, and the class studies the spread of predictions."
+682,Quiet Seat Lab,Review & verification,5,8,"Reworked, same core","Phones at marked seats compare before and after each speaker move during rehearsal, using relative levels only."
+683,Calibration Round Robin,Learning & practice,7,8,"Reworked, same core",Classes pass one object along and see their school’s measurement error shrink year over year.
+684,Donor Bench,Organization & retrieval,9,9,As written,Know which donor machine still has the part.
+685,Assembly Echo,Workflow & automation,8,8,As written,Show build changes at the next run.
+686,Return Ride,Coordination & handoffs,5,8,Only as a different product,A crew’s photo list of pending returns that a driver checks before passing the supplier.
+687,Returns With a Destination,Workflow & automation,6,8,Core idea changed,Share intake photos between two depots so disputes show where damage happened.
+688,The Buying Room,Coordination & handoffs,5,8,Core idea changed,The buyer gets a private room to collect internal objections and share only the summary they choose.
+689,Second Order,Tracking & reflection,7,8,"Reworked, same core",A sell-through check-in that shops answer in one tap before the wholesaler calls.
+690,Customer’s Words,Organization & retrieval,7,8,Core idea changed,Compare the phrases buyers use with the ones on your site and suggest one swap to test.
+691,License by Scene,Review & verification,8,8,As written,Check each new cut against agreed music uses.
+692,Split Sheet Studio,Money management,6,8,Core idea changed,"Agree splits by tapping phones in the session, producing a signed-off record before anyone leaves."
+693,Cold Room Cover,Coordination & handoffs,6,8,Only as a different product,A fridge log by phone photo that builds the service history a technician needs.
+694,Playground Hours,Tracking & reflection,6,8,"Reworked, same core","Neighbors scan a sign to report closed equipment, and the park sees days out of service."
+695,Ribbon Choir,Ideation & creation,6,8,Core idea changed,A phone choir where each person holds one voice and a leader’s gestures reach every screen.
+696,Ink Percussion,Ideation & creation,8,8,As written,Draw shapes and play their outlines.
+697,Shadow Organ,Ideation & creation,7,8,"Reworked, same core","A webcam instrument where drawn zones play under hand shadows, with shareable layouts."
+698,The Question Wall,Participation & civic life,4,8,"Reworked, same core","A library screen question answered by phone, shown as moving tiles that change across the week."
+699,Which Bus From Here?,Mobility & navigation,5,8,"Reworked, same core",A printable landmark-first stop guide any venue can generate from public timetable data.
+700,Open Workbench Live,Learning & practice,4,8,Only as a different product,A mentor marks up stills from an apprentice’s phone and builds a personal fix library.
+701,Night Shift Observatory,Learning & practice,4,8,Only as a different product,"A club plans from public sky data, votes on a target and pools members’ own photos."
+703,Correspondence Garden,Communication & connection,8,8,As written,Two linked gardens shaped by both friends.
+704,Formation Notebook,Ideation & creation,7,8,Core idea changed,"Dancers follow their own path on their phones by audio count, with collisions flagged beforehand."
+705,Folded Light,Ideation & creation,8,8,As written,Preview a paper lampshade’s shadows before cutting.
+706,The Feed Has Knobs,Media & discovery,6,8,Core idea changed,Save knob settings as named moods and swap them with friends.
+707,Keep the Drummer,Media & discovery,7,8,"Reworked, same core",A listening journal where you tag what grabbed you and get searches built from your tags.
+708,Seat Scout,Workflow & automation,5,8,Only as a different product,"A watch that alerts you to a released seat within your limits, leaving the purchase to you."
+709,Pantry Standing Order,Workflow & automation,4,8,Only as a different product,A run-out predictor that prepares a basket with your substitute rules for one-tap approval.
+710,Edition Finder,Workflow & automation,5,8,Only as a different product,A matcher that checks listing photos you paste against your edition’s identifying marks.
